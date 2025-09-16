@@ -1,0 +1,15 @@
+# Python-related files and directories
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.mypy_cache/
+
+# IDE-specific files (e.g., VS Code, PyCharm)
+.vscode/
+.idea/
+
+# PyInstaller-generated files and directories
+build/
+dist/
+*.spec
