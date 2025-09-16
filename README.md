@@ -26,7 +26,7 @@ uv pip install docker typer rich
 # Making it an Executable
 
 uv pip install pyinstaller
-python -m PyInstaller --onefile docker_manager.py
+python -m pyinstaller --onefile docker_manager.py
 
     ├── build
     │   └── docker_manager
